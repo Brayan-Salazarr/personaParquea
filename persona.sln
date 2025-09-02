@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "parqueadero", "parqueadero\parqueadero.csproj", "{84294D10-659F-4C1A-A5C9-4AF539642050}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Datos", "Datos\Datos.csproj", "{647A5E19-4957-4C2F-A502-BFBA9759EC18}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Logica", "Logica\Logica.csproj", "{384AC90C-100E-4D27-888A-9133DF86E899}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{84294D10-659F-4C1A-A5C9-4AF539642050}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84294D10-659F-4C1A-A5C9-4AF539642050}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84294D10-659F-4C1A-A5C9-4AF539642050}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84294D10-659F-4C1A-A5C9-4AF539642050}.Release|Any CPU.Build.0 = Release|Any CPU
+		{647A5E19-4957-4C2F-A502-BFBA9759EC18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{647A5E19-4957-4C2F-A502-BFBA9759EC18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{647A5E19-4957-4C2F-A502-BFBA9759EC18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{647A5E19-4957-4C2F-A502-BFBA9759EC18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{384AC90C-100E-4D27-888A-9133DF86E899}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{384AC90C-100E-4D27-888A-9133DF86E899}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{384AC90C-100E-4D27-888A-9133DF86E899}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{384AC90C-100E-4D27-888A-9133DF86E899}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C3923C5-D195-4100-9CF2-A4C592B04B02}
+	EndGlobalSection
+EndGlobal

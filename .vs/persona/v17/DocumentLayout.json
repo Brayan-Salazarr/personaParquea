@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pavil\\source\\repos\\persona\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{647A5E19-4957-4C2F-A502-BFBA9759EC18}|Datos\\Datos.csproj|c:\\users\\pavil\\source\\repos\\persona\\datos\\basedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647A5E19-4957-4C2F-A502-BFBA9759EC18}|Datos\\Datos.csproj|solutionrelative:datos\\basedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{647A5E19-4957-4C2F-A502-BFBA9759EC18}|Datos\\Datos.csproj|c:\\users\\pavil\\source\\repos\\persona\\datos\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{647A5E19-4957-4C2F-A502-BFBA9759EC18}|Datos\\Datos.csproj|solutionrelative:datos\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384AC90C-100E-4D27-888A-9133DF86E899}|Logica\\Logica.csproj|c:\\users\\pavil\\source\\repos\\persona\\logica\\personacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384AC90C-100E-4D27-888A-9133DF86E899}|Logica\\Logica.csproj|solutionrelative:logica\\personacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84294D10-659F-4C1A-A5C9-4AF539642050}|parqueadero\\parqueadero.csproj|C:\\Users\\pavil\\source\\repos\\persona\\parqueadero\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{84294D10-659F-4C1A-A5C9-4AF539642050}|parqueadero\\parqueadero.csproj|solutionrelative:parqueadero\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84294D10-659F-4C1A-A5C9-4AF539642050}|parqueadero\\parqueadero.csproj|c:\\users\\pavil\\source\\repos\\persona\\parqueadero\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84294D10-659F-4C1A-A5C9-4AF539642050}|parqueadero\\parqueadero.csproj|solutionrelative:parqueadero\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConexionBD.cs",
+              "DocumentMoniker": "C:\\Users\\pavil\\source\\repos\\persona\\Datos\\ConexionBD.cs",
+              "RelativeDocumentMoniker": "Datos\\ConexionBD.cs",
+              "ToolTip": "C:\\Users\\pavil\\source\\repos\\persona\\Datos\\ConexionBD.cs",
+              "RelativeToolTip": "Datos\\ConexionBD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T02:35:14.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonaController.cs",
+              "DocumentMoniker": "C:\\Users\\pavil\\source\\repos\\persona\\Logica\\PersonaController.cs",
+              "RelativeDocumentMoniker": "Logica\\PersonaController.cs",
+              "ToolTip": "C:\\Users\\pavil\\source\\repos\\persona\\Logica\\PersonaController.cs",
+              "RelativeToolTip": "Logica\\PersonaController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T02:31:25.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaseDatos.cs",
+              "DocumentMoniker": "C:\\Users\\pavil\\source\\repos\\persona\\Datos\\BaseDatos.cs",
+              "RelativeDocumentMoniker": "Datos\\BaseDatos.cs",
+              "ToolTip": "C:\\Users\\pavil\\source\\repos\\persona\\Datos\\BaseDatos.cs",
+              "RelativeToolTip": "Datos\\BaseDatos.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T02:27:46.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\pavil\\source\\repos\\persona\\parqueadero\\Form1.cs",
+              "RelativeDocumentMoniker": "parqueadero\\Form1.cs",
+              "ToolTip": "C:\\Users\\pavil\\source\\repos\\persona\\parqueadero\\Form1.cs",
+              "RelativeToolTip": "parqueadero\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T04:09:12.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\pavil\\source\\repos\\persona\\parqueadero\\Form1.cs",
+              "RelativeDocumentMoniker": "parqueadero\\Form1.cs",
+              "ToolTip": "C:\\Users\\pavil\\source\\repos\\persona\\parqueadero\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "parqueadero\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T02:22:06.702Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
